@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request</title>
+</head>
+<body>
+   
+    <fieldset>
+            <legend>Persona</legend>
+ <p>
+        <label for="inpNombre">Nombre</label>
+        <input type="text" id="inpNombre" name="inpNombre">
+    </p>
+        <p>
+        <label for="inpApellido">Apellido</label>
+        <input type="text" id="inpApellido" name="inpApellido">
+    </p>
+    <button id="btnEnviar">Enviar</button>
+    </fieldset>
+    <hr>
+    <fieldset>
+        <legend>Lista de personas</legend>
+        <button id="btnListar" type="button">Listar</button>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                </tr>
+            </thead>
+            <tbody id="bodyTablePersonas">
+
+            </tbody>
+        </table>
+    </fieldset>
+
+    <script src="app.js"></script>
+</body>
+</html>
